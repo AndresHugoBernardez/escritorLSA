@@ -1,2 +1,2 @@
-#Algoritmo para contruir la fuente
+# Algoritmo para contruir la fuente
 * Se requiere FontForge
