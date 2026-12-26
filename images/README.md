@@ -1,2 +1,2 @@
-#Construcción del diccionario:
-*Imagenes no presente
+# Construcción del diccionario:
+*Imagenes no presente*
