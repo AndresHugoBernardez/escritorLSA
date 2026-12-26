@@ -6,7 +6,7 @@
 # Sin suavizado, optimización ni eliminación de motas
 # ============================================================
 
-$carpeta = "C:\Users\Andrux\Downloads\senias"
+$carpeta = "C:\senias"
 $potrace = Join-Path $carpeta "potrace.exe"
 $salida  = Join-Path $carpeta "SVG_Potrace_800"
 
