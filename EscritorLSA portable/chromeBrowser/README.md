@@ -1,5 +1,6 @@
 # Página Portable
 **Ejecuta EscritorLSA offline, sin instalación y sin conexión a Internet.**
+**Solo válido para Google Chrome**
 
 ### Requerimientos
 - `index.html`
